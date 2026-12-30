@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="our_castle"
-run/main_scene="uid://brvpc0u4svo1p"
+run/main_scene="uid://ckubhutq203uq"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
