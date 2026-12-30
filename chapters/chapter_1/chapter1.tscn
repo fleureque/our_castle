@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ckubhutq203uq"]
+
+[ext_resource type="Script" uid="uid://bjoq6lcuk0lbu" path="res://chapters/chapter_1/chapter_1.gd" id="1_e42ff"]
+[ext_resource type="PackedScene" uid="uid://brvpc0u4svo1p" path="res://story.tscn" id="2_hgax6"]
+
+[node name="Node2D" type="Node2D" unique_id=60938928]
+script = ExtResource("1_e42ff")
+
+[node name="StoryElements" parent="." unique_id=445985286 instance=ExtResource("2_hgax6")]
+scale = Vector2(1, 1.0076326)
