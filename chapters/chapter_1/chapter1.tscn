@@ -6,6 +6,7 @@
 [node name="Node2D" type="Node2D" unique_id=60938928]
 script = ExtResource("1_e42ff")
 metadata/line = 0
+metadata/index = 0
 
 [node name="StoryElements" parent="." unique_id=445985286 instance=ExtResource("2_hgax6")]
 scale = Vector2(1, 1.0076326)

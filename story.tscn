@@ -62,7 +62,6 @@ offset_bottom = 645.0
 scale = Vector2(0.9997188, 1.0272415)
 theme_override_styles/normal = SubResource("StyleBoxTexture_76aiv")
 text = "What a pity. Yet another one has departed."
-horizontal_alignment = 1
 autowrap_mode = 3
 
 [node name="CharacterName" type="Label" parent="." unique_id=1629440568]
