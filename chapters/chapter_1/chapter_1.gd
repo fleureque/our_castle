@@ -118,11 +118,12 @@ func _unhandled_input(event: InputEvent) -> void:
 		var x = get_meta("line")
 		var y = get_meta("index")
 		if x == len(STORY):
-			pass#switch to new chapter!
+			get_tree().change_scene_to_file("res://chapters/chapter_2/chapter2.tscn")
 		line_info = STORY[x]
 		if y == len(line_info["transcript"]) - 1:
 			set_meta("line", x + 1)
 			set_meta("index", 0)
+
 
 			line_info = STORY[x + 1]
 			load_info()

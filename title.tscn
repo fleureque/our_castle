@@ -10,6 +10,13 @@ bg_color = Color(0.019607844, 0.019607844, 0.015686275, 0.60784316)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_21yf0"]
 bg_color = Color(0.019607844, 0.019607844, 0.019607844, 0.7490196)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7lgly"]
+content_margin_left = 40.0
+content_margin_top = 10.0
+content_margin_right = 40.0
+content_margin_bottom = 10.0
+bg_color = Color(0.007843138, 0.007843138, 0.007843138, 0.8)
+
 [node name="Node2D" type="Node2D" unique_id=717284440]
 script = ExtResource("1_oyqm6")
 
@@ -18,7 +25,7 @@ offset_right = 1152.0
 offset_bottom = 646.0
 texture = ExtResource("1_y7k74")
 
-[node name="Label" type="Label" parent="." unique_id=540914153]
+[node name="TitleDisplay" type="Label" parent="." unique_id=540914153]
 offset_top = 517.0
 offset_right = 1154.0
 offset_bottom = 648.0
@@ -52,3 +59,17 @@ offset_bottom = 307.0
 theme_override_font_sizes/font_size = 50
 theme_override_styles/normal = SubResource("StyleBoxFlat_21yf0")
 text = "START"
+
+[node name="TextContainer" type="Label" parent="." unique_id=589406489]
+visible = false
+offset_left = 41.0
+offset_top = 42.0
+offset_right = 609.0
+offset_bottom = 500.0
+theme_override_font_sizes/font_size = 37
+theme_override_styles/normal = SubResource("StyleBoxFlat_7lgly")
+autowrap_mode = 2
+
+[connection signal="pressed" from="HelpButton" to="." method="_on_help_button_pressed"]
+[connection signal="pressed" from="AboutButton" to="." method="_on_about_button_pressed"]
+[connection signal="pressed" from="StartButton" to="." method="_on_start_button_pressed"]
