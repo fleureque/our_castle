@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://brvpc0u4svo1p"]
 
-[ext_resource type="Texture2D" uid="uid://dhrt4ktp7qfow" path="res://images/backgrounds/flood.png" id="1_76aiv"]
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gst2a"]
+load_path = "res://.godot/imported/flood.png-b2ab5e9f2ac53c95908e6f92b8a87c19.ctex"
 
 [sub_resource type="Gradient" id="Gradient_gst2a"]
 
@@ -8,15 +9,15 @@
 gradient = SubResource("Gradient_gst2a")
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_76aiv"]
-content_margin_left = 10.0
+content_margin_left = 40.0
 content_margin_top = 20.0
-content_margin_right = 10.0
+content_margin_right = 40.0
 content_margin_bottom = 10.0
 texture = SubResource("GradientTexture2D_27gb3")
 modulate_color = Color(0.2748681, 0.2606468, 0.2545089, 0.7490196)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4nfae"]
-bg_color = Color(0.18039216, 0.14117648, 0.11764706, 0.7294118)
+bg_color = Color(0.007843138, 0.007843138, 0.007843138, 0.76862746)
 
 [node name="StoryElements" type="Control" unique_id=445985286]
 layout_mode = 3
@@ -32,13 +33,14 @@ layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 scale = Vector2(0.9978489, 1.0098374)
-texture = ExtResource("1_76aiv")
+texture = SubResource("CompressedTexture2D_gst2a")
 expand_mode = 3
 
 [node name="Sprite1" type="TextureRect" parent="." unique_id=1078263265]
 layout_mode = 0
 offset_right = 383.0
 offset_bottom = 647.0
+expand_mode = 1
 
 [node name="Sprite2" type="TextureRect" parent="." unique_id=73391486]
 layout_mode = 0
@@ -60,6 +62,7 @@ offset_top = 430.0
 offset_right = 1151.0
 offset_bottom = 645.0
 scale = Vector2(0.9997188, 1.0272415)
+theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxTexture_76aiv")
 text = "What a pity. Yet another one has departed."
 autowrap_mode = 3
@@ -71,6 +74,7 @@ offset_top = 382.0
 offset_right = 1152.0
 offset_bottom = 431.0
 scale = Vector2(1.0033443, 1.0017695)
+theme_override_font_sizes/font_size = 40
 theme_override_styles/normal = SubResource("StyleBoxFlat_4nfae")
 text = "Lady Isolde"
 horizontal_alignment = 1

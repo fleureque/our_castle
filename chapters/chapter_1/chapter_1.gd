@@ -1,46 +1,89 @@
 extends Node2D
 
-const STORY = {
-	001: {"background": "",
-	 "sprites": [], 
-	"speaker": "Lady Isolde",
-	"transcript": ["How sorry I feel for him! How I regret sending the poor man to hold the gate."]},
-	002: {"background": "",
-	"sprites": [],
-	"speaker": "", 
-	"transcript" : ["You blink, looking up at Lady Isolde."]},
-	003: {"background": "",
-	"sprites": [],
-	"speaker": "", 
-	"transcript" : ["She smiles tearfully at you, a wistful, sorrowful look in her eyes."]},
-	004: {"background": "",
-	"sprites": [],
-	"speaker": "Lady Isolde", 
-	"transcript" : ["Yet another one has departed, lost to the Bell.", "But what was I to have done? Tell me, child! What could I have done?"]},
-	005: {"background": "",
-	"sprites": [],
-	"speaker": "", 
-	"transcript" : ["She takes a handkerchief to the corner of her eye, dabbing at it gently."]},
-	006: {"background": "",
-	"sprites": [],
-	"speaker": "", 
-	"transcript" : ["You feel a tinge of disgust creeping up your spine at her ‘remorse’.", "This is what she always does.", "She knows! She knows full well that she’s condemning them to death when she sends them to the gate."]},
-	007: {"background": "",
-	"sprites": [],
-	"speaker": "", 
-	"transcript" : ["You swallow it down. After all, you’re complicit, aren’t you?", "It’s thanks to their sacrifices that any of you can survive in this castle."]},
-	008: {"background": "",
-	"sprites": [],
-	"speaker": "", 
-	"transcript" : ["And it’s a natural fact of the world that the rich dictate who lives and dies, isn’t it?"]},
-	009: {"background": "",
-	"sprites": [],
-	"speaker": "", 
-	"transcript" : ["In fact, you’re lucky.", "Lucky that there's someone who takes on the unbearable task of sending people to their doom."]},
-	010: {"background": "",
-	"sprites": [],
-	"speaker": "", 
-	"transcript" : ["You stare helplessly at the gate.", "The castle is half-submerged beneath the waves.", "You shudder as you think of how cold the man’s death must have been."]},
+const STORY = {1: {'background': '',
+'sprites': [],
+'speaker': 'Lady Isolde',
+'transcript': ['How sorry I feel for him! How boundless my regret is!']},
+2: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['This again.', ' You wearily look at the Lady.']},
+3: {'background': '',
+'sprites': ["", "", "res://images/sprites/isolde/isolde_sad.png"],
+'speaker': '',
+'transcript': ['Her hands are clutched over her mouth, a wistful, sorrowful look in her eyes.']},
+4: {'background': '',
+'sprites': [],
+'speaker': 'Lady Isolde',
+'transcript': ['Oh dear, oh dear! But what was I to do? Tell me, warden! What could I have done?']},
+5: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['She dabs at the corner of her eye gently with a handkerchief.']},
+6: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['Ah, this again - what she always does.', ' She knows! She knows full well that, by sending them to the gate, she condemns the proxies to death.']},
+7: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['Well.', ' You’re complicit, aren’t you? You wouldn’t be alive if it wasn’t for sacrifice upon sacrifice.', ' And that’s why you’re willing to turn a blind eye to what goes on behind the scenes.']},
+8: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['In fact, you’re lucky.', ' Lucky that she’s the one who takes on the unbearable task of sending people to their doom.']},
+9: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['You stare helplessly at the gate.', ' The castle is half-submerged beneath the waves.', ' You shudder as you think of how cold the man’s death must have been.']},
+10: {'background': '',
+'sprites': ["res://images/sprites/isolde/isolde_smiling.png", "", ""],
+'speaker': 'Lady Isolde',
+'transcript': ['Shall we return now, warden?']},
+11: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['You nod.']},
+12: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['You trudge behind her.', ' The waves slosh against the walls of the castle before you.', ' They look so real, but they’ll be gone, just like that, in a snap of a finger.']},
+13: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['Before you can think any more, you shake your head, suddenly nauseous.', ' How many bodies are piled under that water? How many seasons has it been?']},
+14: {'background': '',
+'sprites': ["res://images/sprites/isolde/isolde_sad.png", "", ""],
+'speaker': 'Lady Isolde',
+'transcript': ['Are you alright, warden?']},
+15: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['She looks at you, eyebrows creased gently.']},
+16: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['You swallow, then nod.']},
+17: {'background': '',
+'sprites': [],
+'speaker': 'Warden',
+'transcript': ['Yes, Lady Isolde.']},
+18: {'background': '',
+'sprites': ["res://images/sprites/isolde/isolde_smiling.png", "", ""],
+'speaker': '',
+'transcript': ['She smiles back.']},
+19: {'background': '',
+'sprites': [],
+'speaker': 'Lady Isolde',
+'transcript': ['Good.']},
+20: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['As much as you hate her, you can’t help but understand her.', ' Actually, do you have the right to hate her?']},
+21: {'background': '',
+'sprites': [],
+'speaker': '',
+'transcript': ['You’d do no different if you were in her position.', ' It’s not her fault.', ' It’s the Bell’s fault.']},
 }
 
 var line_info = {}
@@ -51,11 +94,11 @@ func load_info():
 		$StoryElements/Background.texture = line_info["background"]
 	if line_info["sprites"]:
 		if line_info["sprites"][0]:
-			$StoryElements/Sprite1.texture = line_info["sprites"][0]
+			$StoryElements/Sprite1.texture = load(line_info["sprites"][0])
 		if line_info["sprites"][1]:
-			$StoryElements/Sprite1.texture = line_info["sprites"][1]
+			$StoryElements/Sprite1.texture = load(line_info["sprites"][1])
 		if line_info["sprites"][2]:
-			$StoryElements/Sprite1.texture = line_info["sprites"][2]
+			$StoryElements/Sprite1.texture = load(line_info["sprites"][2])
 	$StoryElements/CharacterName.text = line_info["speaker"]
 	$StoryElements/Transcript.text = line_info["transcript"][0]
 	
@@ -79,6 +122,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		if y == len(line_info["transcript"]) - 1:
 			set_meta("line", x + 1)
 			set_meta("index", 0)
+
+
 			line_info = STORY[x + 1]
 			load_info()
 		else:
