@@ -1,3 +1,54 @@
 [gd_scene format=3 uid="uid://dhqk2ueodh06w"]
 
+[ext_resource type="Script" uid="uid://cjeecjrlj34o5" path="res://title.gd" id="1_oyqm6"]
+[ext_resource type="Texture2D" uid="uid://c6wops42emtrm" path="res://images/backgrounds/flood.png" id="1_y7k74"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1crhd"]
+content_margin_left = 40.0
+bg_color = Color(0.019607844, 0.019607844, 0.015686275, 0.60784316)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_21yf0"]
+bg_color = Color(0.019607844, 0.019607844, 0.019607844, 0.7490196)
+
 [node name="Node2D" type="Node2D" unique_id=717284440]
+script = ExtResource("1_oyqm6")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=719358139]
+offset_right = 1152.0
+offset_bottom = 646.0
+texture = ExtResource("1_y7k74")
+
+[node name="Label" type="Label" parent="." unique_id=540914153]
+offset_top = 517.0
+offset_right = 1154.0
+offset_bottom = 648.0
+theme_override_font_sizes/font_size = 100
+theme_override_styles/normal = SubResource("StyleBoxFlat_1crhd")
+text = "OUR CASTLE"
+
+[node name="HelpButton" type="Button" parent="." unique_id=1515956867]
+offset_left = 640.0
+offset_top = 433.0
+offset_right = 1126.0
+offset_bottom = 499.0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_21yf0")
+text = "HELP"
+
+[node name="AboutButton" type="Button" parent="." unique_id=1241989068]
+offset_left = 640.0
+offset_top = 351.0
+offset_right = 1126.0
+offset_bottom = 417.0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_21yf0")
+text = "ABOUT"
+
+[node name="StartButton" type="Button" parent="." unique_id=800652950]
+offset_left = 640.0
+offset_top = 264.0
+offset_right = 1126.0
+offset_bottom = 307.0
+theme_override_font_sizes/font_size = 50
+theme_override_styles/normal = SubResource("StyleBoxFlat_21yf0")
+text = "START"

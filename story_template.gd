@@ -32,6 +32,8 @@ func start_chapter():
 func _unhandled_input(event: InputEvent) -> void:
 	
 	if event.is_action_pressed("continue"):
+		
+		
 		var x = get_meta("line")
 		var y = get_meta("index")
 		if x == len(STORY):

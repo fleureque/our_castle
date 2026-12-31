@@ -114,6 +114,7 @@ func _ready() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	
 	if event.is_action_pressed("continue"):
+		$StoryElements/CTC.play()
 		var x = get_meta("line")
 		var y = get_meta("index")
 		if x == len(STORY):
@@ -122,7 +123,6 @@ func _unhandled_input(event: InputEvent) -> void:
 		if y == len(line_info["transcript"]) - 1:
 			set_meta("line", x + 1)
 			set_meta("index", 0)
-
 
 			line_info = STORY[x + 1]
 			load_info()
