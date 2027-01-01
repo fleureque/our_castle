@@ -44,7 +44,7 @@ const STORY = {1: {'background': '',
 'sprites': [],
 'speaker': '',
 'transcript': ['You nod.']},
-12: {'background': '',
+12: {'background': 'res://images/backgrounds/balcony.png',
 'sprites': [],
 'speaker': '',
 'transcript': ['You trudge behind her.', ' The waves slosh against the walls of the castle before you.', ' They look so real, but they’ll be gone, just like that, in a snap of a finger.']},
@@ -85,49 +85,4 @@ const STORY = {1: {'background': '',
 'speaker': '',
 'transcript': ['You’d do no different if you were in her position.', ' It’s not her fault.', ' It’s the Bell’s fault.']},
 }
-
-var line_info = {}
-
-
-func load_info():
-	if line_info["background"]:
-		$StoryElements/Background.texture = line_info["background"]
-	if line_info["sprites"]:
-		if line_info["sprites"][0]:
-			$StoryElements/Sprite1.texture = load(line_info["sprites"][0])
-		if line_info["sprites"][1]:
-			$StoryElements/Sprite1.texture = load(line_info["sprites"][1])
-		if line_info["sprites"][2]:
-			$StoryElements/Sprite1.texture = load(line_info["sprites"][2])
-	$StoryElements/CharacterName.text = line_info["speaker"]
-	$StoryElements/Transcript.text = line_info["transcript"][0]
-	
-func append_line(y):
-	$StoryElements/Transcript.text += " " + line_info["transcript"][y]
-
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	set_meta("line", 001)
-	set_meta("index", 0)
-
-
-func _unhandled_input(event: InputEvent) -> void:
-	
-	if event.is_action_pressed("continue"):
-		$StoryElements/CTC.play()
-		var x = get_meta("line")
-		var y = get_meta("index")
-		if x == len(STORY):
-			get_tree().change_scene_to_file("res://chapters/chapter_2/chapter2.tscn")
-		line_info = STORY[x]
-		if y == len(line_info["transcript"]) - 1:
-			set_meta("line", x + 1)
-			set_meta("index", 0)
-
-
-			line_info = STORY[x + 1]
-			load_info()
-		else:
-			set_meta("index", y + 1)
-			append_line(y + 1)
-		
+const next_path = "res://chapters/chapter_2/chapter2.tscn"

@@ -1,5 +1,6 @@
 [gd_scene format=4 uid="uid://brvpc0u4svo1p"]
 
+[ext_resource type="Script" uid="uid://by50b1tkig8yp" path="res://story_elements.gd" id="1_27gb3"]
 [ext_resource type="AudioStream" uid="uid://bm14e4ganv6jk" path="res://audio/warden_answer.ogg" id="1_76aiv"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gst2a"]
@@ -26,6 +27,14 @@ data = PackedByteArray("cW9hZgAAPGICAKxEFAAQKAAAAAAAAAAAAAAAAOAAQAAAAAAAAAAAAAAA
 format = 3
 stereo = true
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1crhd"]
+content_margin_left = 20.0
+content_margin_top = 5.0
+bg_color = Color(0.015686275, 0.015686275, 0.015686275, 0.6862745)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e42ff"]
+bg_color = Color(0.003921569, 0.003921569, 0.003921569, 0.90588236)
+
 [node name="StoryElements" type="Control" unique_id=445985286]
 layout_mode = 3
 anchors_preset = 15
@@ -33,6 +42,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_27gb3")
 
 [node name="Background" type="TextureRect" parent="." unique_id=99884610]
 custom_minimum_size = Vector2(1152, 648)
@@ -71,7 +81,7 @@ offset_bottom = 646.4851
 scale = Vector2(0.9997188, 1.0272415)
 theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxTexture_76aiv")
-text = "What a pity. Yet another one has departed."
+text = "(Use the Enter button to start the  scene)"
 autowrap_mode = 3
 
 [node name="CharacterName" type="Label" parent="." unique_id=1629440568]
@@ -81,9 +91,8 @@ offset_top = 431.99997
 offset_right = 1148.0
 offset_bottom = 484.99997
 scale = Vector2(1.0033443, 1.0017695)
-theme_override_font_sizes/font_size = 40
+theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxFlat_4nfae")
-text = "Lady Isolde"
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -94,3 +103,22 @@ volume_db = -14.0
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=982500115]
 stream = ExtResource("1_76aiv")
 autoplay = true
+
+[node name="ChapterInfo" type="Label" parent="." unique_id=706038488]
+layout_mode = 0
+offset_left = 39.0
+offset_top = 18.0
+offset_right = 382.0
+offset_bottom = 84.0
+theme_override_font_sizes/font_size = 24
+theme_override_styles/normal = SubResource("StyleBoxFlat_1crhd")
+text = "Chapter 1 (C to hide)"
+
+[node name="TextContainer" type="Label" parent="." unique_id=535820977]
+visible = false
+layout_mode = 0
+offset_left = 91.0
+offset_top = 54.0
+offset_right = 1053.0
+offset_bottom = 594.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_e42ff")

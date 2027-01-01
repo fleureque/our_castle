@@ -6,8 +6,8 @@ Coded in Godot, 2026-2027
 A gothic visual novel about sacrifice and unfairness. 
 (A bit melodramatic)"""
 
-const HELP = """Use the 'enter' button to continue along the story (on your keyboard)
-Type 'P' on your keyboard to access preferences."""
+const HELP = """Enter: continue story
+'C': hide and show chapter counter"""
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

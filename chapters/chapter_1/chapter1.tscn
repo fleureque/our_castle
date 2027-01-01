@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bjoq6lcuk0lbu" path="res://chapters/chapter_1/chapter_1.gd" id="1_e42ff"]
 [ext_resource type="PackedScene" uid="uid://brvpc0u4svo1p" path="res://story.tscn" id="2_hgax6"]
+[ext_resource type="Script" uid="uid://cs23i5hno672g" path="res://chapters/chapter_1/story_container.gd" id="3_hgax6"]
 
 [node name="Node2D" type="Node2D" unique_id=60938928]
 script = ExtResource("1_e42ff")
@@ -10,3 +11,7 @@ metadata/index = 0
 
 [node name="StoryElements" parent="." unique_id=445985286 instance=ExtResource("2_hgax6")]
 scale = Vector2(1, 1.0076326)
+
+[node name="StoryContainer" type="Node" parent="." unique_id=370070822]
+unique_name_in_owner = true
+script = ExtResource("3_hgax6")
