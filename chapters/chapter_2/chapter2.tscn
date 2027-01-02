@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://bl75p52xslv5o"]
 
-[ext_resource type="Script" uid="uid://cyswx26u6nqtn" path="res://chapters/chapter_2/chapter_2.gd" id="1_rxvk0"]
 [ext_resource type="PackedScene" uid="uid://brvpc0u4svo1p" path="res://story.tscn" id="2_a48rp"]
+[ext_resource type="Script" uid="uid://bvk1iilopjdy0" path="res://chapters/chapter_2/story_container.gd" id="3_k2xqu"]
 
 [node name="Node2D" type="Node2D" unique_id=805594706]
-script = ExtResource("1_rxvk0")
 
 [node name="StoryElements" parent="." unique_id=445985286 instance=ExtResource("2_a48rp")]
+
+[node name="StoryContainer" type="Node" parent="." unique_id=1587798054]
+unique_name_in_owner = true
+script = ExtResource("3_k2xqu")

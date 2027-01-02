@@ -3,9 +3,6 @@
 [ext_resource type="Script" uid="uid://by50b1tkig8yp" path="res://story_elements.gd" id="1_27gb3"]
 [ext_resource type="AudioStream" uid="uid://bm14e4ganv6jk" path="res://audio/warden_answer.ogg" id="1_76aiv"]
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_gst2a"]
-load_path = "res://.godot/imported/flood.png-b2ab5e9f2ac53c95908e6f92b8a87c19.ctex"
-
 [sub_resource type="Gradient" id="Gradient_gst2a"]
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_27gb3"]
@@ -47,10 +44,9 @@ script = ExtResource("1_27gb3")
 [node name="Background" type="TextureRect" parent="." unique_id=99884610]
 custom_minimum_size = Vector2(1152, 648)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_right = 1154.4833
+offset_bottom = 648.0
 scale = Vector2(0.9978489, 1.0098374)
-texture = SubResource("CompressedTexture2D_gst2a")
 expand_mode = 3
 
 [node name="Sprite1" type="TextureRect" parent="." unique_id=1078263265]
@@ -75,21 +71,20 @@ offset_bottom = 647.0
 
 [node name="Transcript" type="Label" parent="." unique_id=398151667]
 layout_mode = 0
-offset_top = 486.0
+offset_top = 465.0
 offset_right = 1151.0
-offset_bottom = 646.4851
+offset_bottom = 645.9282
 scale = Vector2(0.9997188, 1.0272415)
-theme_override_font_sizes/font_size = 30
+theme_override_font_sizes/font_size = 28
 theme_override_styles/normal = SubResource("StyleBoxTexture_76aiv")
-text = "(Use the Enter button to start the  scene)"
 autowrap_mode = 3
 
 [node name="CharacterName" type="Label" parent="." unique_id=1629440568]
 layout_mode = 0
 offset_left = -3.0
-offset_top = 431.99997
+offset_top = 406.0
 offset_right = 1148.0
-offset_bottom = 484.99997
+offset_bottom = 464.89575
 scale = Vector2(1.0033443, 1.0017695)
 theme_override_font_sizes/font_size = 36
 theme_override_styles/normal = SubResource("StyleBoxFlat_4nfae")
@@ -102,6 +97,7 @@ volume_db = -14.0
 
 [node name="Music" type="AudioStreamPlayer" parent="." unique_id=982500115]
 stream = ExtResource("1_76aiv")
+pitch_scale = 1.3
 autoplay = true
 
 [node name="ChapterInfo" type="Label" parent="." unique_id=706038488]

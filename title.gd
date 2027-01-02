@@ -33,4 +33,5 @@ func change_visibility(item):
 	$TextContainer.text = item
 
 func _on_start_button_pressed() -> void:
-	get_tree().change_scene_to_file("res://chapters/chapter_1/chapter1.tscn")
+	$TextureRect.visible = not $TextureRect.visible
+	get_tree().change_scene_to_file("res://chapters/chapter_2/chapter2.tscn")

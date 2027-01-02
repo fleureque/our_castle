@@ -24,6 +24,9 @@ func _unhandled_input(event: InputEvent) -> void:
 		var x = get_meta("line")
 		var y = get_meta("index") 
 		if x == len(STORY):
+
+
+
 			get_tree().change_scene_to_file(%StoryContainer.next_path)
 		line_info = STORY[x]
 		if y == len(line_info["transcript"]) - 1:
@@ -52,7 +55,7 @@ func append_line(y):
 func load_info():
 	if line_info["background"]:
 		$Background.texture = load(line_info["background"])
-	if line_info["sprites"]:
+	if not len(line_info["sprites"]) == 0:
 		if line_info["sprites"][0]:
 			$Sprite1.texture = load(line_info["sprites"][0])
 		if line_info["sprites"][1]:
